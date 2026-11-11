@@ -72,7 +72,7 @@ permalink: /terms/
 서비스 이용과 관련한 문의는 아래로 연락해 주세요.
 
 - 운영자: 김소현
-- 이메일: sohyunc0916@gmail.com
+- 이메일: carefabric.help@gmail.com
 
 ---
 

@@ -9,5 +9,6 @@ permalink: /
 
 - [개인정보 처리방침](privacy/)
 - [이용약관](terms/)
+- [고객 지원 · 계정 삭제](support/)
 
-문의: sohyunc0916@gmail.com
+문의: carefabric.help@gmail.com
