@@ -70,7 +70,7 @@ permalink: /support/
 - **휴대폰 백업:** Google 백업이나 iCloud 백업에 남은 사본은 휴대폰 또는 Google·Apple 계정 설정에서 지울 수 있어요.
 - **로그인 연동:** 로그인에 쓴 서비스의 계정 설정에서 CareFabric 연결을 해제할 수 있어요.
   - 네이버: 네이버 → 내정보 → 이력관리 → 연결된 서비스 관리
-  - Apple: iPhone 설정 → Apple 계정 → 로그인 및 보안 → Apple로 로그인
+  - Apple: iPhone 설정 맨 위의 이름 → "Apple로 로그인"(iOS 버전에 따라 "로그인 및 보안" 안), 또는 [account.apple.com](https://account.apple.com) → 로그인 및 보안 → Apple로 로그인
 
 도움이 필요하면 위의 이메일로 연락해 주세요.
 
